@@ -1,5 +1,5 @@
 """Download a bounded JSONL(.gz) review sample from an authorised public URL."""
-import argparse, gzip, json, shutil, urllib.request
+import argparse, gzip, json, urllib.request
 from pathlib import Path
 def main():
  p=argparse.ArgumentParser(description='Use a provider download URL you are authorised to use.')

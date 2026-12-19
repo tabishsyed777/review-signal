@@ -1,5 +1,5 @@
 """Extract review-level aspects. Rules are an auditable baseline; OpenAI mode is opt-in."""
-import argparse, json, os, re
+import argparse, json, re
 from pathlib import Path
 import pandas as pd
 
