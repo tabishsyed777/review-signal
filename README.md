@@ -81,3 +81,44 @@ dist/          Static dashboard and generated display payload
 ## License
 
 Code in this repository is available under the [MIT License](LICENSE). Third-party data, models, and platform terms remain subject to their own licenses and policies.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["review-signal"]
+    root --> n0["scripts/ (5 files): Helper scripts"]
+    root --> n1["labels/ (1 files): Project file"]
+    root --> n2["requirements.txt: Python dependency manifest"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `review-signal` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 10 |
+| **Primary Languages** | Python (5) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `labels/` | Directory | 1 | Project directory |
+| `scripts/` | Directory | 5 | Helper and automation scripts |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `requirements.txt` | File | 1 | Python dependency manifest |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install dependencies** | `pip install -r requirements.txt` |
